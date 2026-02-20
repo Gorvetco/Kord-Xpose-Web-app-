@@ -1,0 +1,10 @@
+
+{
+  "appId": "com.kordxpose.karaoke",
+  "appName": "Kord Xpose",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
